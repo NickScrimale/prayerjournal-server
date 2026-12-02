@@ -40,3 +40,4 @@ def register_user(request):
             'profile_image_url': user.profile_image_url
     }
     return Response(data)
+    
